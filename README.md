@@ -1,6 +1,10 @@
 # 🤖 Telegram Forwarder Bot (No Trades No Gains Edition) 📈
 
-Found this useful? **[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [Donate with crypto](https://github.com/DiMiTriFrog/ForwardBotTG/blob/main/.github/DONATE.md#crypto)
+## ❤️ Did this make your day a little easier? :)
+
+If you enjoyed this project, you can buy me dinner. It would mean a lot to me!
+
+**[🍽️ Buy me dinner](https://donate.stripe.com/cNi5kE88O4sna6Y6GUasg00)** · [💛 Donate with crypto](https://github.com/DiMiTriFrog/ForwardBotTG/blob/main/.github/DONATE.md#crypto)
 
 Este bot está diseñado para reenviar mensajes de un grupo base de Telegram a múltiples grupos destino. Ha sido desarrollado y es utilizado principalmente para la comunidad gratuita de señales de trading **No Trades No Gains**.
 
